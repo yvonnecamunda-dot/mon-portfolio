@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Yvonne - Ma Progression</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                black: "#0A0A0C",
+                dark: "#121216",
+                purple: "#7C3AED",
+                accent: "#A78BFA",
+              },
+            },
+            animation: {
+              "pulse-slow": "pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+            },
+          },
+        },
+      };
+    </script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #0a0a0c;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0a0a0c;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #8e4dff;
+        border-radius: 4px;
+      }
+      .bg-overlay {
+        background: linear-gradient(
+          180deg,
+          rgba(10, 10, 12, 0.85) 0%,
+          rgba(18, 18, 22, 0.95) 100%
+        );
+      }
+    </style>
+  </head>
+
+  <nav
+    class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-xl border-b border-white/5"
+  >
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="text-2xl font-black tracking-tighter text-white">
+        YVONNE<span class="text-violetMain">.</span>C
+      </div>
+      <div
+        class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium text-gray-400"
+      >
+        <a href="index.html" class="hover:text-violetLight transition-colors"
+          >Accueil</a
+        >
+        <a href="prog.html" class="hover:text-violetLight transition-colors"
+          >Progression</a
+        >
+        <a
+          href="competences.html"
+          class="hover:text-violetLight transition-colors"
+          >Compétences</a
+        >
+
+        <a
+          href="contacter.html"
+          class="hover:text-violetLight transition-colors"
+          >Me contacter</a
+        >
+      </div>
+    </div>
+  </nav>
+
+  <body class="text-gray-100 overflow-x-hidden antialiased">
+    <section
+      class="relative min-h-screen py-20 px-4 sm:px-6 lg:px-8 flex flex-col justify-center bg-cover bg-center bg-no-repeat bg-fixed"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1920&q=80&quot;);
+      "
+    >
+      <div class="absolute inset-0 bg-overlay z-0"></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-tr from-brand-purple/10 via-transparent to-brand-purple/5 z-0"
+      ></div>
+
+      <div
+        class="relative z-10 max-w-6xl mx-auto w-full"
+        x-data="{ activeTab: 'timeline' }"
+      >
+        <div
+          class="text-center mb-16 transform transition duration-1000 ease-out"
+          x-data="{ show: false }"
+          x-init="setTimeout(() => show = true, 100)"
+          :class="show ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'"
+        >
+          <h2
+            class="text-3xl sm:text-5xl font-bold text-white mb-4 tracking-tight mt-10"
+          >
+            Ma
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-accent"
+              >Progression</span
+            >
+          </h2>
+          <p
+            class="max-w-2xl mx-auto text-base sm:text-lg text-gray-400 font-light"
+          >
+            Du parcours d'excellence au Lycée Cirzezi jusqu'à l'acquisition de
+            mes compétences en développement web pour propulser mes futurs
+            projets universitaires.
+          </p>
+        </div>
+
+        <div class="flex justify-center mb-12">
+          <div
+            class="bg-brand-dark/80 p-1.5 rounded-xl border border-gray-800 backdrop-blur-md inline-flex w-full max-w-md"
+          >
+            <button
+              @click="activeTab = 'timeline'"
+              :class="activeTab === 'timeline' ? 'bg-brand-purple text-white shadow-lg shadow-brand-purple/30' : 'text-gray-400 hover:text-white'"
+              class="flex-1 py-2.5 px-4 rounded-lg font-medium text-sm transition-all duration-300 ease-in-out focus:outline-none"
+            >
+              Chronologie
+            </button>
+            <button
+              @click="activeTab = 'skills'"
+              :class="activeTab === 'skills' ? 'bg-brand-purple text-white shadow-lg shadow-brand-purple/30' : 'text-gray-400 hover:text-white'"
+              class="flex-1 py-2.5 px-4 rounded-lg font-medium text-sm transition-all duration-300 ease-in-out focus:outline-none"
+            >
+              Compétences Tech
+            </button>
+          </div>
+        </div>
+
+        <div
+          x-show="activeTab === 'timeline'"
+          x-transition:enter="transition ease-out duration-500"
+          x-transition:enter-start="opacity-0 translate-y-4"
+          x-transition:enter-end="opacity-100 translate-y-0"
+          class="relative border-l border-brand-purple/30 ml-4 md:ml-32 space-y-12"
+        >
+          <div class="relative pl-8 md:pl-12 group">
+            <div
+              class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-purple border-4 border-brand-black group-hover:scale-125 transition-transform duration-300"
+            >
+              <div
+                class="absolute inset-0 rounded-full bg-brand-accent animate-ping opacity-75"
+              ></div>
+            </div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-4 gap-4 bg-brand-dark/50 p-6 rounded-2xl border border-gray-800 backdrop-blur-md hover:border-brand-purple/40 transition-all duration-300"
+            >
+              <div class="md:col-span-1">
+                <span
+                  class="text-sm font-semibold text-brand-accent uppercase tracking-wider block"
+                  >En cours</span
+                >
+                <span class="text-xs text-gray-500 font-medium"
+                  >Lycée Cirezi</span
+                >
+              </div>
+              <div class="md:col-span-3">
+                <h3
+                  class="text-lg font-bold text-white mb-2 group-hover:text-brand-accent transition-colors"
+                >
+                  Finaliste - Parcours Performant
+                </h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                  Consolidation d'un profil académique solide et rigoureux.
+                  Développement d'une forte capacité de logique et d'analyse,
+                  des bases indispensables pour entamer de grandes études
+                  universitaires.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative pl-8 md:pl-12 group">
+            <div
+              class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-purple border-4 border-brand-black group-hover:scale-125 transition-transform duration-300"
+            ></div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-4 gap-4 bg-brand-dark/50 p-6 rounded-2xl border border-gray-800 backdrop-blur-md hover:border-brand-purple/40 transition-all duration-300"
+            >
+              <div class="md:col-span-1">
+                <span
+                  class="text-sm font-semibold text-brand-accent uppercase tracking-wider block"
+                  >Immersion</span
+                >
+                <span class="text-xs text-gray-500 font-medium"
+                  >Autodidacte & Formation</span
+                >
+              </div>
+              <div class="md:col-span-3">
+                <h3
+                  class="text-lg font-bold text-white mb-2 group-hover:text-brand-accent transition-colors"
+                >
+                  Apprentissage des Technologies Web
+                </h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                  Apprentissage intensif pour acquérir l'autonomie technique
+                  nécessaire. Maîtrise progressive de l'architecture web, de la
+                  sémantique moderne HTML5 et des styles adaptatifs.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative pl-8 md:pl-12 group">
+            <div
+              class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-purple/40 border-4 border-brand-black group-hover:scale-125 transition-transform duration-300"
+            ></div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-4 gap-4 bg-brand-dark/50 p-6 rounded-2xl border border-gray-800 backdrop-blur-md hover:border-brand-purple/40 transition-all duration-300"
+            >
+              <div class="md:col-span-1">
+                <span
+                  class="text-sm font-semibold text-gray-500 uppercase tracking-wider block"
+                  >Futur Proche</span
+                >
+                <span class="text-xs text-gray-600 font-medium"
+                  >Université & Innovation</span
+                >
+              </div>
+              <div class="md:col-span-3">
+                <h3
+                  class="text-lg font-bold text-white mb-2 group-hover:text-brand-accent transition-colors"
+                >
+                  Concrétisation des Projets
+                </h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                  Utilisation des compétences acquises pour concevoir des
+                  applications réelles, résoudre des problématiques concrètes et
+                  exceller dès le premier jour sur les bancs de l'université.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          x-show="activeTab === 'skills'"
+          x-transition:enter="transition ease-out duration-500"
+          x-transition:enter-start="opacity-0 translate-y-4"
+          x-transition:enter-end="opacity-100 translate-y-0"
+          class="grid grid-cols-1 sm:grid-cols-2 gap-6"
+        >
+          <div
+            class="bg-brand-dark/60 p-6 rounded-2xl border border-gray-800 backdrop-blur-md hover:border-brand-purple/40 transition-all duration-300"
+          >
+            <div class="flex justify-between items-center mb-2">
+              <h4 class="text-white font-semibold text-sm">HTML5 Sémantique</h4>
+              <span
+                class="text-xs font-bold text-brand-accent bg-brand-purple/20 px-2 py-0.5 rounded"
+                >90%</span
+              >
+            </div>
+            <div class="w-full bg-brand-black rounded-full h-2 overflow-hidden">
+              <div
+                class="bg-gradient-to-r from-brand-purple to-brand-accent h-2 rounded-full"
+                style="width: 90%"
+              ></div>
+            </div>
+          </div>
+
+          <div
+            class="bg-brand-dark/60 p-6 rounded-2xl border border-gray-800 backdrop-blur-md hover:border-brand-purple/40 transition-all duration-300"
+          >
+            <div class="flex justify-between items-center mb-2">
+              <h4 class="text-white font-semibold text-sm">
+                Tailwind CSS & Responsive
+              </h4>
+              <span
+                class="text-xs font-bold text-brand-accent bg-brand-purple/20 px-2 py-0.5 rounded"
+                >85%</span
+              >
+            </div>
+            <div class="w-full bg-brand-black rounded-full h-2 overflow-hidden">
+              <div
+                class="bg-gradient-to-r from-brand-purple to-brand-accent h-2 rounded-full"
+                style="width: 85%"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-2xl font-bold text-white mb-6 italic italic">
+          "L'éducation est l'arme la plus puissante."
+        </h2>
+        <div class="flex justify-center space-x-6 mb-10">
+          <a
+            href="#"
+            class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-violetMain transition-colors"
+            ><i class="fa-brands fa-linkedin-in text-white"></i
+          ></a>
+          <a
+            href="#"
+            class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-violetMain transition-colors"
+            ><i class="fa-brands fa-github text-white"></i
+          ></a>
+          <a
+            href="mailto:yvonnecamunda@gmail.com"
+            class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-violetMain transition-colors"
+            ><i class="fa-solid fa-envelope text-white"></i
+          ></a>
+        </div>
+        <p class="text-gray-600 text-sm tracking-widest uppercase">
+          &copy; 2026 Yvonne Camunda • Toujours innover
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

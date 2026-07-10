@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yvonne - Compétences & Expertise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                black: "#070709",
+                dark: "#0F0F13",
+                purple: "#7C3AED",
+                accent: "#A78BFA",
+                neon: "#C084FC",
+              },
+            },
+            animation: {
+              float: "float 6s ease-in-out infinite",
+              "pulse-slow": "pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+            },
+            keyframes: {
+              float: {
+                "0%, 100%": { transform: "translateY(0px)" },
+                "50%": { transform: "translateY(-10px)" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #070709;
+      }
+      .code-font {
+        font-family: "Fira Code", monospace;
+      }
+      .bg-matrix-overlay {
+        background: linear-gradient(
+          180deg,
+          rgba(7, 7, 9, 0.9) 0%,
+          rgba(15, 15, 19, 0.95) 100%
+        );
+      }
+      .glass-card {
+        background: rgba(22, 22, 31, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .glass-card:hover {
+        border-color: rgba(124, 58, 237, 0.4);
+        box-shadow: 0 10px 30px -10px rgba(124, 58, 237, 0.3);
+      }
+      @keyframes codeScroll {
+        0% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(-50%);
+        }
+      }
+      .code-stream {
+        animation: codeScroll 40s linear infinite;
+      }
+    </style>
+  </head>
+
+  <nav
+    class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-xl border-b border-white/5"
+  >
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="text-2xl font-black tracking-tighter text-white">
+        YVONNE<span class="text-violetMain">.</span>C
+      </div>
+      <div
+        class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium text-gray-400"
+      >
+        <a href="index.html" class="hover:text-violetLight transition-colors"
+          >Accueil</a
+        >
+        <a href="prog.html" class="hover:text-violetLight transition-colors"
+          >Progression</a
+        >
+        <a
+          href="competences.html"
+          class="hover:text-violetLight transition-colors"
+          >Compétences</a
+        >
+
+        <a
+          href="contacter.html"
+          class="hover:text-violetLight transition-colors"
+          >Me contacter</a
+        >
+      </div>
+    </div>
+  </nav>
+  <body class="text-gray-200 overflow-x-hidden antialiased">
+    <section
+      class="relative min-h-screen py-24 px-4 mt-20 sm:px-6 lg:px-8 flex flex-col justify-center overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 z-0 opacity-15 overflow-hidden select-none pointer-events-none code-font text-xs text-brand-accent leading-relaxed"
+      >
+        <div class="absolute inset-0 bg-matrix-overlay z-10"></div>
+        <div class="code-stream whitespace-pre p-4">
+          <code>
+            // Yvonne - Finaliste Lycée Cirzezi & Dev Web function
+            initiateAcademicSuccess() { const rigor = "Excellence Cirzezi"; let
+            logicCapabilities = 100; let adaptiveLearning = true; return {
+            rigor, logicCapabilities, adaptiveLearning }; } class WebApplication
+            { constructor(title) { this.title = title; this.stack = ["HTML5",
+            "CSS3", "TailwindCSS", "Python", "JS"]; this.isResponsive = true;
+            this.isComplete = true; } } def
+            resolve_advanced_problem(data_stream): matrix = [[0 for _ in
+            range(5)] for _ in range(5)] return True
+          </code>
+          <code>
+            // Yvonne - Finaliste Lycée Cirzezi & Dev Web function
+            initiateAcademicSuccess() { const rigor = "Excellence Cirzezi"; let
+            logicCapabilities = 100; return { rigor, logicCapabilities }; }
+          </code>
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-6xl mx-auto w-full">
+        <div class="text-center mb-20">
+          <h2
+            class="text-3xl sm:text-5xl font-extrabold text-white mb-4 tracking-tight"
+          >
+            Compétences &
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple via-brand-neon to-brand-accent"
+              >Savoir-Faire</span
+            >
+          </h2>
+          <p
+            class="max-w-2xl mx-auto text-base sm:text-lg text-gray-400 font-light"
+          >
+            L'alliance de la rigueur analytique d'une finaliste et de l'agilité
+            technique d'une développeuse web moderne.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-8">
+            <div
+              class="glass-card p-6 rounded-2xl transform transition-all duration-300 hover:-translate-y-1"
+            >
+              <div class="flex items-center gap-4 mb-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-brand-purple/20 border border-brand-purple/40 flex items-center justify-center text-brand-accent text-xl"
+                >
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-white">
+                    Rigueur intellectuelle
+                  </h3>
+                  <p class="text-xs text-brand-accent font-medium">
+                    Lycée Cirezi
+                  </p>
+                </div>
+              </div>
+              <p class="text-gray-400 text-sm leading-relaxed font-light">
+                Un parcours performant axé sur l'excellence. Capacité éprouvée à
+                assimiler des charges de travail denses, à aborder des concepts
+                abstraits complexes, et à structurer un raisonnement logique
+                sans faille. Des atouts clés pour réussir le cycle
+                universitaire.
+              </p>
+            </div>
+
+            <div
+              class="glass-card p-6 rounded-2xl transform transition-all duration-300 hover:-translate-y-1"
+            >
+              <div class="flex items-center gap-4 mb-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-brand-purple/20 border border-brand-purple/40 flex items-center justify-center text-brand-accent text-xl"
+                >
+                  <i class="fa-solid fa-chalkboard-user"></i>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-white">
+                    Pédagogie & Clarté
+                  </h3>
+                  <p class="text-xs text-brand-accent font-medium">
+                    Transmission des concepts
+                  </p>
+                </div>
+              </div>
+              <p class="text-gray-400 text-sm leading-relaxed font-light">
+                Parfaitement capable d'expliquer avec aisance les notions
+                fondamentales des différents langages de programmation (HTML5,
+                CSS3, Python, JavaScript). Comprendre un concept en profondeur
+                me permet de le transmettre clairement.
+              </p>
+            </div>
+
+            <div
+              class="p-6 rounded-2xl bg-gradient-to-br from-brand-purple/30 to-brand-black border border-brand-purple/20 text-center animate-float"
+            >
+              <div
+                class="text-4xl font-extrabold text-white tracking-tight mb-1"
+              >
+                100%
+              </div>
+              <div
+                class="text-xs uppercase tracking-wider text-brand-accent font-semibold"
+              >
+                Prête pour l'innovation universitaire
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-6">
+            <div class="glass-card p-8 rounded-3xl space-y-8">
+              <h3 class="text-xl font-bold text-white flex items-center gap-3">
+                <i class="fa-solid fa-code text-brand-neon"></i> Compétences
+                Techniques Actuelles
+              </h3>
+
+              <div class="space-y-2">
+                <div class="flex justify-between items-end">
+                  <div>
+                    <h4 class="text-white font-semibold text-sm">
+                      Création de Sites Web Complets
+                    </h4>
+                    <p class="text-xs text-gray-500 font-light">
+                      Architecture, développement d'interfaces fluides et
+                      intégration.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="w-full bg-brand-black rounded-full h-2.5 p-0.5 border border-gray-800"
+                >
+                  <div
+                    class="bg-gradient-to-r from-brand-purple via-brand-neon to-brand-accent h-1.5 rounded-full"
+                    style="width: 95%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <div class="flex justify-between items-end">
+                  <div>
+                    <h4 class="text-white font-semibold text-sm">
+                      Écosystème Responsive (HTML5, CSS3 & Tailwind)
+                    </h4>
+                    <p class="text-xs text-gray-500 font-light">
+                      Mise en page moderne, utilisation avancée des grilles et
+                      design Mobile-First.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="w-full bg-brand-black rounded-full h-2.5 p-0.5 border border-gray-800"
+                >
+                  <div
+                    class="bg-gradient-to-r from-brand-purple via-brand-neon to-brand-accent h-1.5 rounded-full"
+                    style="width: 90%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <div class="flex justify-between items-end">
+                  <div>
+                    <h4 class="text-white font-semibold text-sm">
+                      Python & Logique de Programmation
+                    </h4>
+                    <p class="text-xs text-gray-500 font-light">
+                      Structure de données, écriture d'algorithmes clairs et
+                      résolution de problèmes.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="w-full bg-brand-black rounded-full h-2.5 p-0.5 border border-gray-800"
+                >
+                  <div
+                    class="bg-gradient-to-r from-brand-purple via-brand-neon to-brand-accent h-1.5 rounded-full"
+                    style="width: 80%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-gray-800">
+                <h4 class="text-sm font-semibold text-white mb-4">
+                  Outils complémentaires & Soft Skills
+                </h4>
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="text-xs bg-brand-black text-gray-300 px-3 py-1.5 rounded-lg border border-gray-800 hover:border-brand-purple/40 transition-colors"
+                  >
+                    <i class="fa-brands fa-git-alt text-orange-500 mr-1.5"></i>
+                    Git & GitHub
+                  </span>
+                  <span
+                    class="text-xs bg-brand-black text-gray-300 px-3 py-1.5 rounded-lg border border-gray-800 hover:border-brand-purple/40 transition-colors"
+                  >
+                    <i class="fa-solid fa-terminal text-green-400 mr-1.5"></i>
+                    Terminal / Scripting
+                  </span>
+                  <span
+                    class="text-xs bg-brand-black text-gray-300 px-3 py-1.5 rounded-lg border border-gray-800 hover:border-brand-purple/40 transition-colors"
+                  >
+                    <i
+                      class="fa-regular fa-lightbulb text-yellow-400 mr-1.5"
+                    ></i>
+                    Esprit Critique & Analyse
+                  </span>
+                  <span
+                    class="text-xs bg-brand-black text-gray-300 px-3 py-1.5 rounded-lg border border-gray-800 hover:border-brand-purple/40 transition-colors"
+                  >
+                    <i class="fa-solid fa-bolt text-cyan-400 mr-1.5"></i>
+                    Auto-apprentissage accéléré
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-2xl font-bold text-white mb-6 italic italic">
+          "L'éducation est l'arme la plus puissante."
+        </h2>
+        <div class="flex justify-center space-x-6 mb-10">
+          <a
+            href="#"
+            class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-violetMain transition-colors"
+            ><i class="fa-brands fa-linkedin-in text-white"></i
+          ></a>
+          <a
+            href="#"
+            class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-violetMain transition-colors"
+            ><i class="fa-brands fa-github text-white"></i
+          ></a>
+          <a
+            href="mailto:yvonnecamunda@gmail.com"
+            class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center hover:bg-violetMain transition-colors"
+            ><i class="fa-solid fa-envelope text-white"></i
+          ></a>
+        </div>
+        <p class="text-gray-600 text-sm tracking-widest uppercase">
+          &copy; 2026 Yvonne Camunda • Toujours innover
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
